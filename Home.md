@@ -1,7 +1,7 @@
 # Welcome to Kairos!
 
 ## Introduction
-Kairos is a small library of classes that aid in simplifying timing tasks.
+Kairos is a small library of classes that aid in simplifying timing tasks by providing event sequencing, flexible clocks (alterable speed and direction), fps information, timestep simplification and more.
 
 ## Classes
 - **Absorel**  
