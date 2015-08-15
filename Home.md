@@ -33,7 +33,7 @@ Simple class for keeping track of frames per second. Updates once per second. Us
 
 ## Information
 All of Kairos's functions/classes are in the `kairos` namespace.
- 
+
 Kairos has one list of inclusion: `<Kairos/all.hpp>`  
 `<Kairos.hpp>` just includes `<Kairos/all.hpp>`
 
