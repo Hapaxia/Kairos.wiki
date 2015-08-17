@@ -19,7 +19,7 @@ Pausable countdown timer. Uses `Stopwatch`.
 - **Continuum**  
 Flexible time control. Ability to change the speed of time (including backwards). Uses `Stopwatch`.
 
-- **Timestep Lite**  
+- **[[Timestep Lite]]**  
 Light class to help with timestep control. Does not keep track of time; this must be done manually.
 
 - **Timestep**  
@@ -39,3 +39,9 @@ Kairos has one list of inclusion: `<Kairos/all.hpp>`
 
 Kairos has no external dependencies.  
 Some of the examples may depend on external libraries.
+
+
+
+
+
+
