@@ -22,7 +22,7 @@ Flexible time control. Ability to change the speed of time (including backwards)
 - **[[Timestep Lite]]**  
 Light class to help with timestep control. Does not keep track of time; this must be done manually.
 
-- **Timestep**  
+- **[[Timestep]]**  
 Timestep control. Keeps track of time internally so no need for external clock. Has more features than the "lite" version such as an ability to pause and setting a maximum time accumulation. Uses `Continuum`.
 
 - **Yalpes**  
