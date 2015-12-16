@@ -1,7 +1,7 @@
 # Welcome to Kairos!
 
 ## Introduction
-Kairos is a small library of classes that aid in simplifying timing tasks by providing event sequencing, flexible clocks (alterable speed and direction), fps information, timestep simplification and more.
+Kairos is a small library of classes that aid in simplifying timing tasks by providing event sequencing, flexible clocks (alterable speed and direction), frames-per-second information, timestep simplification and more.
 
 ## Classes
 - **Absorel**  
@@ -11,7 +11,7 @@ Signed number type represented using an **abso**lute value (int) and a **rel**at
 Time duration type.
 
 - **Stopwatch**  
-Pausable stopwatch. Uses `Duration`. <chrono> is used for clock.
+Pausable stopwatch. Uses `Duration`. \<chrono\> is used for clock.
 
 - **Timer**  
 Pausable countdown timer. Uses `Stopwatch`.
@@ -29,7 +29,7 @@ Timestep control. Keeps track of time internally so no need for external clock. 
 Event sequence playback system. Plays back events of any structure. Has a number of separate tracks of events. Each track stores them in a vector with a timecode (`Absorel`), and transfers them into a 'waiting queue' vector if time passes it. Can also automatically remove the events during the following update or can be left and new events will be added to them. Entirely template-based. Uses `Absorel` (for current timecode position), `Duration` (for current play time), and `Stopwatch`.
 
 - **Basic Clock**  
-Basic class that provides the current time. Uses <chrono> to access the system clock.
+Basic class that provides the current time. Uses \<chrono\> to access the system clock.
 
 - **FPS Lite**  
 Simple class for keeping track of frames per second. Updates once per second. Uses `Stopwatch`.
